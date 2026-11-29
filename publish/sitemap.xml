@@ -1562,7 +1562,7 @@
     </url>
   
     <url>
-      <loc>https://www.dafnaedery.com.br/carteira-bicolor-chocolate-com-petroleo-pintura-manual</loc>
+      <loc>https://www.dafnaedery.com.br/carteira-bicolor-cafe-pintura-manual</loc>
       <changefreq>weekly</changefreq>
       <priority>0.9</priority>
     </url>
@@ -1940,7 +1940,7 @@
     </url>
   
     <url>
-      <loc>https://www.dafnaedery.com.br/carteira-bicolor-vermelho-coracao-sagrado-pintura-manual</loc>
+      <loc>https://www.dafnaedery.com.br/carteira-bicolor-vermelho-coracao-pintura-manual</loc>
       <changefreq>weekly</changefreq>
       <priority>0.9</priority>
     </url>
@@ -3200,13 +3200,13 @@
     </url>
   
     <url>
-      <loc>https://www.dafnaedery.com.br/pages/contato</loc>
+      <loc>https://www.dafnaedery.com.br/pages/atacado-revenda</loc>
       <changefreq>monthly</changefreq>
       <priority>0.7</priority>
     </url>
   
     <url>
-      <loc>https://www.dafnaedery.com.br/pages/atacado-revenda</loc>
+      <loc>https://www.dafnaedery.com.br/pages/contato</loc>
       <changefreq>monthly</changefreq>
       <priority>0.7</priority>
     </url>
@@ -3224,13 +3224,19 @@
     </url>
   
     <url>
+      <loc>https://www.dafnaedery.com.br/pages/faq</loc>
+      <changefreq>monthly</changefreq>
+      <priority>0.7</priority>
+    </url>
+  
+    <url>
       <loc>https://www.dafnaedery.com.br/pages/pagamentos</loc>
       <changefreq>monthly</changefreq>
       <priority>0.7</priority>
     </url>
   
     <url>
-      <loc>https://www.dafnaedery.com.br/pages/faq</loc>
+      <loc>https://www.dafnaedery.com.br/pages/pintura-manual</loc>
       <changefreq>monthly</changefreq>
       <priority>0.7</priority>
     </url>
@@ -3243,12 +3249,6 @@
   
     <url>
       <loc>https://www.dafnaedery.com.br/pages/sale</loc>
-      <changefreq>monthly</changefreq>
-      <priority>0.7</priority>
-    </url>
-  
-    <url>
-      <loc>https://www.dafnaedery.com.br/pages/pintura-manual</loc>
       <changefreq>monthly</changefreq>
       <priority>0.7</priority>
     </url>
@@ -3296,6 +3296,12 @@
     </url>
   
     <url>
+      <loc>https://www.dafnaedery.com.br/admin/index</loc>
+      <changefreq>monthly</changefreq>
+      <priority>0.6</priority>
+    </url>
+  
+    <url>
       <loc>https://www.dafnaedery.com.br/app/index</loc>
       <changefreq>monthly</changefreq>
       <priority>0.6</priority>
@@ -3305,12 +3311,6 @@
       <loc>https://www.dafnaedery.com.br/maintenance/index</loc>
       <changefreq>weekly</changefreq>
       <priority>0.8</priority>
-    </url>
-  
-    <url>
-      <loc>https://www.dafnaedery.com.br/admin/index</loc>
-      <changefreq>monthly</changefreq>
-      <priority>0.6</priority>
     </url>
   
 </urlset>
