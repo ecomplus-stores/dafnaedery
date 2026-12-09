@@ -3218,6 +3218,12 @@
     </url>
   
     <url>
+      <loc>https://www.dafnaedery.com.br/pages/atacado-revenda</loc>
+      <changefreq>monthly</changefreq>
+      <priority>0.7</priority>
+    </url>
+  
+    <url>
       <loc>https://www.dafnaedery.com.br/pages/contato</loc>
       <changefreq>monthly</changefreq>
       <priority>0.7</priority>
@@ -3225,12 +3231,6 @@
   
     <url>
       <loc>https://www.dafnaedery.com.br/pages/destaques-da-semana</loc>
-      <changefreq>monthly</changefreq>
-      <priority>0.7</priority>
-    </url>
-  
-    <url>
-      <loc>https://www.dafnaedery.com.br/pages/atacado-revenda</loc>
       <changefreq>monthly</changefreq>
       <priority>0.7</priority>
     </url>
@@ -3266,13 +3266,13 @@
     </url>
   
     <url>
-      <loc>https://www.dafnaedery.com.br/pages/sale</loc>
+      <loc>https://www.dafnaedery.com.br/pages/sobre-nos</loc>
       <changefreq>monthly</changefreq>
       <priority>0.7</priority>
     </url>
   
     <url>
-      <loc>https://www.dafnaedery.com.br/pages/sobre-nos</loc>
+      <loc>https://www.dafnaedery.com.br/pages/sale</loc>
       <changefreq>monthly</changefreq>
       <priority>0.7</priority>
     </url>
