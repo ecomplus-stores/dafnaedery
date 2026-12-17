@@ -3,6 +3,12 @@
   functions = "functions-zip"
 
 [[redirects]]
+  from = "/porta-celular-com-alca-acafrao"
+  to = "/porta-celular-alca-acafrao"
+  status = 301
+  force = true
+
+[[redirects]]
   from = "/*"
   to = "/.netlify/functions/ssr?slug=:splat"
   status = 200
